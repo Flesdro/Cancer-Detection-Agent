@@ -10,7 +10,8 @@
       "Bash(python3 -m py_compile core/models.py)",
       "Read(//Users/wangjue/.claude/projects/-Users-wangjue-------/memory/**)",
       "Bash(ls MEMORY.md)",
-      "WebSearch"
+      "WebSearch",
+      "Bash(python3 evaluate_luna16.py --self_test)"
     ]
   }
 }
