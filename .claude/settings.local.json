@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import anthropic; print\\('anthropic', anthropic.__version__\\)\")",
+      "Bash(python3 -c \"import scipy; print\\('scipy', scipy.__version__\\)\")",
+      "Bash(python3 demo.py)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 demo.py --image sample_data/demo_pathology.png --question \"适合PARP抑制剂吗?\")",
+      "Bash(python3 -m py_compile core/models.py)",
+      "Read(//Users/wangjue/.claude/projects/-Users-wangjue-------/memory/**)",
+      "Bash(ls MEMORY.md)",
+      "WebSearch"
+    ]
+  }
+}

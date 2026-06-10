@@ -1,0 +1,12 @@
+# 必需（项目离线即可运行）
+numpy>=1.24
+pillow>=10.0
+scipy>=1.11
+
+# Agent LLM 模式（可选，设置 ANTHROPIC_API_KEY 后启用 Claude 工具调度）
+anthropic>=0.40
+
+# 真实深度模型后端（可选，安装后启用 ResNet50/3D-CNN/U-Net）
+# torch>=2.2
+# torchvision>=0.17
+# SimpleITK>=2.3        # 读取 .mhd/.nii/.dcm CT 影像
