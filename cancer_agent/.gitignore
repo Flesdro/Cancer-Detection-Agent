@@ -1,0 +1,16 @@
+# ===== Python (项目本地虚拟环境，不入库) =====
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+outputs/
+
+# ===== 前端依赖与构建产物（项目本地，不入库） =====
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# ===== 杂项 =====
+.DS_Store
+*.log
+.env
